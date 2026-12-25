@@ -1,0 +1,45 @@
+{
+    "name": "clothplan",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Free browser calculator for upholsterers: how much fabric to buy and how to cut it.",
+    "license": "MIT",
+    "author": "Vasili Stoleicov",
+    "type": "module",
+    "engines": {
+        "node": ">=24.15"
+    },
+    "scripts": {
+        "dev": "vite --port 8160 --strictPort",
+        "build": "vite build",
+        "preview": "vite preview --port 8161 --strictPort",
+        "lint": "eslint . --max-warnings 0",
+        "typecheck": "vue-tsc --noEmit && tsc --noEmit -p tsconfig.core.json",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "e2e": "playwright test",
+        "bench": "node scripts/bench.ts",
+        "check": "npm run lint && npm run typecheck && npm test && npm run build && npm run e2e"
+    },
+    "dependencies": {
+        "vue": "^3.5.48"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@fontsource-variable/sofia-sans": "^5.3.1",
+        "@fontsource-variable/sofia-sans-semi-condensed": "^5.3.1",
+        "@playwright/test": "^1.66.1",
+        "@types/node": "^24.19.5",
+        "@vitejs/plugin-vue": "^6.1.2",
+        "@vue/test-utils": "^2.4.11",
+        "eslint": "^10.17.0",
+        "eslint-plugin-vue": "^10.14.0",
+        "jsdom": "^31.3.0",
+        "typescript": "^6.0.3",
+        "typescript-eslint": "^8.77.0",
+        "vite": "^8.4.6",
+        "vitest": "^5.1.2",
+        "vue-eslint-parser": "^10.5.1",
+        "vue-tsc": "^3.4.4"
+    }
+}
