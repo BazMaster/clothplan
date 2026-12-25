@@ -2,6 +2,8 @@
 
 A free calculator for upholsterers and small furniture makers. Enter the parts you want to cover. ClothPlan shows how much fabric to buy and how to cut it.
 
+**Try it: https://bazmaster.github.io/clothplan/**
+
 It runs in the browser. There is no server, no account and no tracking.
 
 ![ClothPlan with an example of two armchairs: 3.4 metres to buy, a measuring tape and a cutting map](docs/media/desktop.png)
@@ -25,7 +27,7 @@ It runs in the browser. There is no server, no account and no tracking.
 You need Node 24.15 or newer.
 
 ```sh
-git clone <address of this repository> clothplan
+git clone https://github.com/BazMaster/clothplan.git
 cd clothplan
 npm ci
 npm run dev
