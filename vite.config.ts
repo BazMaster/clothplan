@@ -35,7 +35,8 @@ export default defineConfig({
     // Relative paths, so the site works in any folder, for example on GitHub Pages.
     base: './',
     plugins: [vue(), contentSecurityPolicy],
-    build: { target: 'es2022' },
+    // Fonts stay separate files: the content policy does not allow data: fonts.
+    build: { target: 'es2022', assetsInlineLimit: 0 },
     worker: { format: 'es' },
     test: {
         include: ['tests/**/*.test.ts'],
