@@ -34,6 +34,6 @@ export function summarise(plan: Plan, layout: Layout, bound: number): Summary {
         price: fabric.pricePerMetre ? fabric.pricePerMetre * metres(buy) : null,
         bound,
         isShortest: layout.length === bound,
-        abovePercent: Math.ceil(((layout.length - bound) / bound) * 1000 - 1e-9) / 10,
+        abovePercent: Math.ceil(((layout.length - bound) / bound) * 1000) / 10,
     };
 }
