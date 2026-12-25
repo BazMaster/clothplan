@@ -1,0 +1,15 @@
+name: Idea
+description: Something that would help you plan fabric
+labels: [idea]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What job are you doing, and what is missing?
+      description: A real example with sizes helps most.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you solve it now?
